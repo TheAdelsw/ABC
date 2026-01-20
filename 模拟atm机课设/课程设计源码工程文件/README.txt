@@ -1,0 +1,2 @@
+使用的是Visual Studio 2022版进行编译 有安装EasyX图形库 cpp格式
+登录的卡号卡密在Userdata文件夹中
